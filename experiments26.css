@@ -1,0 +1,46 @@
+.methods21 button[data-a=enter26]{background:#19394b;color:#afe9ff}
+.wrap26{max-width:1270px;width:96%;padding:0 16px 25px;margin:auto;display:grid;gap:14px}
+.head26,.label26,.rail26,.adjust26,.buttons26,.presets26,.slide26>span{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.head26 span,.label26 span,.read26 small{color:#99b6d1;font-size:13px}
+.head26 h2{font-size:clamp(21px,2.4vw,35px);line-height:1.24;margin:6px 0}
+.head26>button{flex-shrink:0;color:var(--c);border:var(--l)}
+.stage26{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.stage26 section,.controls26,.read26{background:linear-gradient(145deg,#0e1e32e6,#07101de6);border-radius:17px;border:var(--l);min-width:0;padding:13px 19px}
+.stage26 section{display:grid;grid-template-rows:26px minmax(0,1fr);height:clamp(295px,40vh,465px)}
+.label26 b{font-size:16px;font-weight:500}
+.label26 span{color:#8ad6ff}
+#lesson20 #orbit26{cursor:grab;touch-action:none}
+#lesson20 #orbit26:active{cursor:grabbing}
+.rail26{gap:18px}
+.slide26{display:grid;flex:1;min-width:0;gap:5px;color:#c7daee;font-size:14px;margin:0}
+.slide26 output{color:#97defd;font-variant-numeric:tabular-nums}
+.slide26 input{width:100%;min-width:0;margin:0;accent-color:#8cdcff;height:22px;touch-action:pan-y}
+.buttons26,.presets26{gap:6px}
+.presets26{margin:8px 0 13px}
+.presets26 button,.buttons26 button{flex:1;white-space:nowrap;border:1px solid #87d7ff2b;color:#bfd4ee;font-size:14px;background:#14243a;padding:7px 9px;justify-content:center}
+.wrap26 button.on{color:#9ee2ff;background:#153952;border-color:#85cfff7d}
+.adjust26{gap:22px;padding-top:12px;border-top:var(--l)}
+.read26{font-size:15px;line-height:1.55}
+.read26 strong{color:#ffdc98;font-size:17px}
+.read26 p{margin:4px 0;color:#c9def1}
+@media(max-width:1060px){
+ .adjust26{flex-wrap:wrap;gap:10px 18px}.buttons26{width:100%}
+ .presets26{display:grid;grid-template-columns:repeat(4,1fr)}
+ .buttons26 button,.presets26 button{white-space:normal;padding:7px 4px;font-size:13px}
+ .methods21{flex-wrap:wrap}
+}
+@media(max-width:760px){
+ .wrap26{width:100%;padding:0 10px 18px;gap:8px}
+ .stage26{grid-template-columns:1fr;gap:7px}
+ .stage26 section,.controls26,.read26{padding:8px 10px;border-radius:13px}
+ .stage26 section{height:clamp(210px,27vh,290px);grid-template-rows:20px minmax(0,1fr)}
+ .head26 h2{font-size:18px}.head26 span,.label26 span,.read26 small{font-size:11px}
+ .head26 button,.rail26 button{font-size:12px;padding:7px}.rail26{gap:8px}
+ .head26 button svg{display:none}
+ .slide26,.buttons26 button,.presets26 button{font-size:12px}
+ .slide26>span{flex-wrap:wrap;gap:1px 6px}
+ .adjust26{gap:8px}.buttons26{gap:4px}
+ .presets26,.adjust26{margin:4px 0;padding-top:4px}
+ .label26 b,.read26{font-size:14px}.read26 strong{font-size:15px}
+ .methods21 button{min-width:0;white-space:normal}
+}

@@ -1,0 +1,90 @@
+/* ChronoOrbit · observation workspace */
+body{--rim27:#9cd8ff32;--blue27:#9ae2ff;--depth27:0 14px 42px #0005,inset 0 1px #d2ecff0a}
+button:is(:focus-visible),input:focus-visible,select:focus-visible{outline:2px solid #8bdbff;outline-offset:2px}
+header button:not(.brand),#tools button,.railBtns27 button,nav button,#pt button{border-radius:10px;min-height:34px}
+header svg,#tools svg,.railBtns27 svg,nav svg,#pt svg,.btn svg{stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+#tools button,.railBtns27 button,#pt button{width:36px;height:36px;padding:7px}
+#tools svg,#pt svg,.railBtns27 svg{width:19px;height:19px}
+nav button{gap:6px;font-size:14px}
+nav button svg{width:21px;height:21px}
+nav button.on{background:linear-gradient(115deg,#3c99ce30,#79daff11);color:var(--blue27)}
+body.glass27 :is(aside,#tools,nav,#deck,#moons19),#guide27,#cinema27{
+ background:linear-gradient(122deg,#13263aee,#071321dc);border:1px solid var(--rim27);box-shadow:var(--depth27);
+ backdrop-filter:blur(19px) saturate(135%);-webkit-backdrop-filter:blur(19px) saturate(135%)
+}
+body:not(.glass27) :is(aside,#tools,nav,#deck,#moons19,#pip,#hint){background:#0b1625;backdrop-filter:none}
+aside{padding-inline:15px;scrollbar-gutter:auto;isolation:isolate}
+aside>.rail27:first-child{padding:9px 0;min-height:53px;cursor:grab;touch-action:none;user-select:none;background:linear-gradient(120deg,#132539,#0e1c2d);border-bottom:1px solid #96defb22;z-index:3}
+.rail27:active,#pt:active{cursor:grabbing}
+.handle27,.railBtns27{display:flex;align-items:center;gap:3px}
+.handle27{min-width:0;color:var(--blue27)}
+.handle27 svg{width:17px;height:18px;opacity:.74}
+aside .rail27 h2{margin:0;font-size:17px;line-height:1.4;letter-spacing:.04em;color:#e3f3ff;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.railBtns27 button{color:#c6d9ee;width:32px;height:32px}
+.railBtns27 button:hover,#tools button:hover{background:#a0dfff1e;color:#abebff}
+aside.fold27{overflow:hidden;padding-bottom:0;max-height:none}
+.fold27 .rail27{border-bottom:none!important;background:none!important}
+.fold27 #form{display:none}
+.look27{padding:8px 0 12px;border-bottom:var(--l);margin-bottom:15px}
+.look27 small{display:block;line-height:1.6;color:#b0c6dc;margin:6px}
+.look27 h3{margin:6px!important}
+.look27 .guideBtn27{font-size:13px;color:var(--blue27);background:#74d6ff15}
+.look27 .entry{min-height:36px;margin-top:4px}
+.reduce27{padding:4px;background:#061326a6;border:1px solid var(--rim27);vertical-align:middle;margin:0 0 4px 9px;color:#ace6ff;border-radius:8px;pointer-events:auto}
+.reduce27 svg{width:15px;height:15px}
+#hero h1{display:inline-block;max-width:calc(100% - 40px);vertical-align:middle}
+#hero .muted{width:fit-content;max-width:100%}
+#hero>.muted:after{content:""}
+body.sky19 #hero>.muted{display:block}
+#hero:has(.reduce27) h1{text-wrap:balance;overflow-wrap:anywhere}
+.compact27 #hero h1{font-size:22px;margin:6px 0;max-width:calc(100% - 46px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:1.4}
+.compact27 #hero .muted,.compact27 #hero h1 small,.compact27 #pc small,.compact27 #status19,.compact27 #hint .desktop,.compact27 #journey .zoomLegend21,.compact27:not(.event14) #crumb .where21{display:none}
+.compact27 #hero .btn:has(svg){font-size:0;gap:0;padding:10px}
+.compact27 #hero .btn svg{display:block!important;width:18px;height:18px}
+.compact27 #hero .flex{width:fit-content;padding:0}
+#tip27{position:fixed;z-index:125;pointer-events:none;max-width:min(275px,90vw);white-space:normal;padding:7px 12px;border:1px solid #96daff4a;border-radius:9px;line-height:1.5;background:#0d1b2bfa;color:#d9f3ff;font-size:13px;box-shadow:0 6px 18px #0006}
+#guide27{position:fixed;z-index:30;width:min(336px,94vw);max-height:calc(100dvh - 18px);overflow:auto;padding:12px 17px 15px;border:1px solid #94daff66;border-radius:18px}
+#guide27>div:first-child{font-size:12px;letter-spacing:.08em;color:#8ad8ff}
+#guide27 strong{font-size:20px;font-weight:550}
+#guide27 p{color:#c0d5e9;line-height:1.65;font-size:14px;margin:8px 0 14px}
+#guide27 button{padding:7px 9px;font-size:13px}
+#guide27 .primary{flex-direction:row-reverse}
+#guide27 button svg{width:16px;height:16px}
+#guide27 [data-a=try27]{color:var(--blue27);background:#9cdefc14}
+#focus27{pointer-events:none;position:fixed;z-index:29;border:1.5px solid #99e5ff;border-radius:13px;box-shadow:0 0 0 3px #9edfff18,0 0 25px #76d7ff2e}
+#intro .choices22 .tourEntry27{color:#d5f2ff;letter-spacing:.04em;background:#122f4699;border:1px solid #95dfff77}
+#cinema27{position:absolute;bottom:calc(18px + env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);border-radius:26px;padding:5px 9px;z-index:10;display:flex;gap:4px;transition:opacity .28s,translate .28s}
+#cinema27 button{height:36px;border-radius:22px;color:#d4efff}
+#cinema27 #restore{position:static;border:none;box-shadow:none;font-weight:500;background:#89d8ff1c;padding-inline:15px;color:var(--blue27)}
+#cinema27.idle27:not(:hover,:focus-within){opacity:0;translate:0 6px;pointer-events:none}
+@media(min-width:931px) and (min-height:606px){
+ aside.fold27{width:min(300px,32vw)}
+ #hero h1{line-height:1.23}
+ #pt{padding-right:6px}
+ nav{padding:5px}
+ #tools i{height:18px}
+ #hint:not(:empty){max-height:calc(100dvh - var(--b) - var(--h) - var(--w)*.56 - 175px);overflow:auto}
+}
+@media(max-width:930px),(max-height:605px){
+ header button:not(.brand),nav button,#pt button{min-height:28px}
+ nav button{gap:3px;font-size:12px}
+ nav button svg{width:18px;height:18px}
+ #pt button{width:26px;height:28px;padding:4px}
+ #pt button svg{width:16px;height:16px}
+ aside>.rail27:first-child{padding:8px 0 4px;cursor:ns-resize}
+ .rail27:before{content:'';position:absolute;top:4px;left:calc(50% - 18px);width:36px;height:3px;border-radius:3px;background:#94bcdc70}
+ .rail27 .handle27 svg{display:none}
+ body.sky19 #hero>.muted{display:none}
+ #hero .reduce27{padding:5px;margin-bottom:0}
+ .compact27 #hero .btn:has(svg){padding:8px}
+ #guide27 p{margin:6px 0 10px}
+}
+@media(max-width:460px){
+ #intro .choices22 .tourEntry27{font-size:13px;padding-inline:13px}
+ #hero h1{max-width:calc(100% - 44px)}
+ #guide27{padding:9px 12px 12px}
+}
+@media(prefers-reduced-motion:reduce){#cinema27,button{transition:none}}
+.look27 .entry{justify-content:space-between;padding:10px 9px}
+.look27 .entry:not(.on) svg{color:#9db2c9}
+@media(max-width:930px),(max-height:605px){.look27 .entry{flex-direction:row-reverse}}

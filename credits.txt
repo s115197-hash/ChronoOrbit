@@ -1,0 +1,152 @@
+﻿file,credit,license,terms,source,transform
+HYG_v41,"HYG Database / David Nash, Astronexus",CC BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/,https://raw.githubusercontent.com/astronexus/HYG-Database/main/hyg/CURRENT/hygdata_v41.csv,"mag <= 6, exclude Sol, selected fields"
+OpenNGC,Mattia Verga / OpenNGC,CC BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/,https://raw.githubusercontent.com/mattiaverga/OpenNGC/master/database_files/NGC.csv,"reduce fields, require coordinates, skip Dup and NonEx"
+GeoNames,GeoNames.org,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,https://download.geonames.org/export/dump/cities15000.zip,cities15000 selected fields
+eclipses,Eclipse Predictions by Fred Espenak (NASA’s GSFC),attribution,https://eclipse.gsfc.nasa.gov/,https://eclipse.gsfc.nasa.gov/,"catalog times, types, TT conversions and test differences"
+﻿dataset,origin,terms,transform
+hip_zh,"Stellarium Chinese sky culture / Karrie Berglund, Sun Shuwei et al.",CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/,"HIP filter, simplified to traditional Chinese"
+city_alias_candidates,GeoNames.org,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/,"CJK alternatives filtered, converted, unverified"
+HYG_flags,David Nash / HYG v4.1,CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/,distance filtering
+recheck paths lunar sites,Eclipse Predictions by Fred Espenak (NASA’s GSFC),https://eclipse.gsfc.nasa.gov/,"selected fields, model comparisons"
+transits,"Transit Predictions by Fred Espenak, NASA/GSFC",https://eclipse.gsfc.nasa.gov/transit/,UT peak comparison
+distance,NASA Science Hubble Messier Catalog,individual URLs in distance.csv,"approximate light years, extracted from Distance field"
+landscape,Natural Earth + GeoNames.org,"CC BY 4.0 for city IDs, Natural Earth public domain",coarse city point overlay
+zones + tz_test,Timezone Boundary Builder / OpenStreetMap contributors / Evan Siroky / GeoNames.org,ODbL 1.0 https://www.openstreetmap.org/copyright | GeoNames CC BY 4.0 https://creativecommons.org/licenses/by/4.0/,geo-tz/all 8.1.11 original data and city comparison
+meteor,IAU MDC | Jenniskens et al. 2020 PSS 182 104821; see MDC references,"2022-02-28 historical reference sample (9 annual showers); not current peak predictions",first eligible annual row per code
+minor comet,NASA/JPL SSD,https://ssd.jpl.nasa.gov/sb/elem_tables.html,selected orbital elements only
+aurora,NOAA SWPC OVATION,https://www.swpc.noaa.gov/products/aurora-30-minute-forecast,fixed snapshot observation 2026-12-23T07:12Z forecast 08:33Z
+lroc_color_poles_2k,NASA Goddard Space Flight Center Scientific Visualization Studio / Ernie Wright / LRO / Arizona State University,https://svs.gsfc.nasa.gov/4720/,unmodified TIFF for evaluation
+events,Astronomy Engine 2.1.19 and Skyfield 1.55 / JPL DE421,comparison data,2000-2030 TT
+
+ChronoOrbit v1.0
+DB.js contains selected columns merged from the two ChronoOrbit data packs. Coordinates converted to decimal degrees, times to JS milliseconds or TT days relative to J2000. The HYG, Stellarium, and OpenNGC adaptations in DB.js are licensed CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/. Geographic names and alternate names CC BY 4.0. Alternative names are search aids, not verified translations. See attribution above. Astronomy Engine by Don Cross, MIT, license included in astro.js. Lucide icons, see lucide.txt. Saturn and mountain images are illustrative, generated for ChronoOrbit.
+
+v1.1 globe maps converted for display
+Natural Earth II 1:50m shaded relief with water, public domain. https://www.naturalearthdata.com/
+Moon color map: NASA Goddard Space Flight Center Scientific Visualization Studio / Ernie Wright / LRO / Arizona State University. https://svs.gsfc.nasa.gov/4720/
+Planetary rotation based on Astronomy Engine RotationAxis spin variation. The lighting, initial meridian and texture details are illustrative. The orbit plot uses compressed distances and magnified disks.
+
+v1.2 3D scale explorer
+J2000 equatorial directions are transformed with Astronomy Engine Rotation_EQJ_GAL. HYG stellar distances and NASA Hubble Messier catalog distance estimates are used where available. The Milky Way model places the Sun at an illustrative 26,000 light years from the center. Its stellar bar, spiral arms, dust, colors and galaxy shapes are procedural. Extragalactic distances are logarithmically compressed. Transitions are visual blends, not a physical simulation of travel. Objects without distances remain accessible in the sky chart.
+
+v1.3
+HYG v4.1 CI column (David Nash, CC BY-SA 4.0, indexed by HIP) controls illustrative halo colors. Sgr A* coordinates rounded per Chandra X-ray Center https://chandra.harvard.edu/photo/2022/sgra/ . M87* uses the position of M87. Visual reference for the schematic black hole disk and bent light https://science.nasa.gov/svs/black-hole-accretion-disk-visualization/ . Disk, photon ring and gas textures are artistic approximations, not ray-traced measurements or observations.
+
+ChronoOrbit v1.6
+Stellarium modern sky culture • Stellarium team, CC BY-SA 4.0
+https://github.com/Stellarium/stellarium/tree/master/skycultures/modern
+https://creativecommons.org/licenses/by-sa/4.0/
+figures.js combines reduced line patterns and image anchor data with HYG v4.1 / David Nash (CC BY-SA 4.0). Derived dataset shared under CC BY-SA 4.0.
+Constellation artwork © Johan Meuris, Stellarium, Free Art License
+https://johanmeuris.eu/work/stellarium-constellation-art/
+https://artlibre.org/licence/lal/en/
+Original files https://github.com/Stellarium/stellarium/tree/master/skycultures/modern/illustrations
+myths.png is a resized grayscale atlas by ChronoOrbit under the same Free Art License. You may copy, distribute and modify this artwork according to that license. Argo Navis includes Carina, Puppis and Vela. Ophiuchus and Serpens share a single illustration.
+
+ChronoOrbit v1.7
+NASA Scientific Visualization Studio / Ernie Wright, Deep Star Maps 2020
+https://svs.gsfc.nasa.gov/4851/
+Hipparcos-2, Tycho-2, Gaia DR2. The original celestial 4K OpenEXR has been gamma-adjusted and JPEG encoded as gaia.jpg for a scenic background. Use the separate sky chart for coordinates.
+Earth cloud mask from three.js examples (earth_clouds_1024.png)
+https://github.com/mrdoob/three.js/blob/dev/examples/textures/planets/earth_clouds_1024.png
+Static cloud cover, not live meteorological data.
+The MIT License
+
+Copyright © 2010-2026 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+ChronoOrbit v1.8
+Planet maps and solar map by Solar System Scope https://www.solarsystemscope.com/textures/
+Licensed under Creative Commons Attribution 4.0 International https://creativecommons.org/licenses/by/4.0/
+Sun, Mercury, Venus atmosphere, Saturn, Uranus, Neptune and Earth night lights from 2k textures. Earth day, Mars and Jupiter from 8k textures, scaled to 4096 pixels wide. Converted to WebP and re-lit in the renderer. Maps include reconstructions and artistic interpretations. No endorsement is implied.
+Pluto and 20 moons from NASA 3D Resources, Images and Textures, converted to WebP, reduced to at most 1440 pixels wide for moons, with illustrative fill where coverage is missing. NASA imagery use guidelines https://www.nasa.gov/nasa-brand-center/images-and-media/
+Orbital elements NASA/JPL Solar System Dynamics https://ssd.jpl.nasa.gov/sats/elem/ and https://ssd.jpl.nasa.gov/sb/elem_tables.html
+Galilean moon positions by Astronomy Engine. Other moon and minor body positions are approximate. Ring shadows, atmospheric scattering, solar motion, nebular density, asteroid belts, color and sizes are simulated. Taiwan visibility uses a constellation pattern center, excluding refraction for the pattern and ignoring weather, light pollution, terrain and lunar interference.
+NASA map sources
+Jupiter_-_Callisto.jpg https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/Images%20and%20Textures/Jupiter%20-%20Callisto/Jupiter%20-%20Callisto.jpg
+Jupiter_-_Europa.jpg https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/Images%20and%20Textures/Jupiter%20-%20Europa/Jupiter%20-%20Europa.jpg
+Jupiter_-_Ganymede.jpg https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/Images%20and%20Textures/Jupiter%20-%20Ganymede/Jupiter%20-%20Ganymede.jpg
+Jupiter_-_Io_(A).jpg https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/Images%20and%20Textures/Jupiter%20-%20Io%20%28A%29/Jupiter%20-%20Io%20%28A%29.jpg
+Mars_-_Deimos.jpg https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/Images%20and%20Textures/Mars%20-%20Deimos/Mars%20-%20Deimos.jpg
+Mars_-_Phobos.jpg https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/Images%20and%20Textures/Mars%20-%20Phobos/Mars%20-%20Phobos.jpg
+Neptune_-_Triton.jpg https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/Images%20and%20Textures/Neptune%20-%20Triton/Neptune%20-%20Triton.jpg
+Pluto_-_Charon.jpg https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/Images%20and%20Textures/Pluto%20-%20Charon/Pluto%20-%20Charon.jpg
+Pluto.jpg https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/Images%20and%20Textures/Pluto/Pluto.jpg
+Saturn_-_Dione.jpg https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/Images%20and%20Textures/Saturn%20-%20Dione/Saturn%20-%20Dione.jpg
+Saturn_-_Enceladus.jpg https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/Images%20and%20Textures/Saturn%20-%20Enceladus/Saturn%20-%20Enceladus.jpg
+Saturn_-_Iapetus.jpg https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/Images%20and%20Textures/Saturn%20-%20Iapetus/Saturn%20-%20Iapetus.jpg
+Saturn_-_Mimas.jpg https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/Images%20and%20Textures/Saturn%20-%20Mimas/Saturn%20-%20Mimas.jpg
+Saturn_-_Rhea.jpg https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/Images%20and%20Textures/Saturn%20-%20Rhea/Saturn%20-%20Rhea.jpg
+Saturn_-_Tethys.jpg https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/Images%20and%20Textures/Saturn%20-%20Tethys/Saturn%20-%20Tethys.jpg
+Saturn_-_Titan.jpg https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/Images%20and%20Textures/Saturn%20-%20Titan/Saturn%20-%20Titan.jpg
+Uranus_-_Ariel.jpg https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/Images%20and%20Textures/Uranus%20-%20Ariel/Uranus%20-%20Ariel.jpg
+Uranus_-_Miranda.jpg https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/Images%20and%20Textures/Uranus%20-%20Miranda/Uranus%20-%20Miranda.jpg
+Uranus_-_Oberon.jpg https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/Images%20and%20Textures/Uranus%20-%20Oberon/Uranus%20-%20Oberon.jpg
+Uranus_-_Titania.jpg https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/Images%20and%20Textures/Uranus%20-%20Titania/Uranus%20-%20Titania.jpg
+Uranus_-_Umbriel.jpg https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/Images%20and%20Textures/Uranus%20-%20Umbriel/Uranus%20-%20Umbriel.jpg
+
+ChronoOrbit v1.9
+NASA/JPL Horizons API https://ssd-api.jpl.nasa.gov/doc/horizons.html
+JPL Solar System Dynamics https://ssd.jpl.nasa.gov/sats/phys_par/
+Satellite IDs 301, 401–402, 501–504, 601–606, 608, 701–705, 801 and 901. Geometry in km relative to each parent body center, ICRF axes, TDB time. 12-point interpolation of Float32 positions sampled every 45 to 1800 minutes, with padding around 2023–2030. TT approximates TDB. Geometric positions exclude observer light-time and aberration. Outside the data span, approximate elements or Astronomy Engine are used. Planet shadow geometry uses a spherical approximation with modeled penumbra. Compact mode compresses distances and small bodies may be enlarged. Surface attitudes and foreground framing are illustrative.
+Taiwan seasons use pattern-center altitude at half-hour intervals between 20:00 and 23:00 Taiwan standard time. Three consecutive samples at or above 20 degrees on at least half the evenings qualify a month. For planning only. No local terrain, cloud, moonlight or light pollution model in the month filter.
+
+Moon phases,NASA Science,Reference,,https://science.nasa.gov/moon/moon-phases/,Original teaching diagram
+Seasons,NOAA National Weather Service,Reference,,https://www.weather.gov/cle/Seasons,Original teaching diagram
+Eclipse viewing,NASA Science,Reference,,https://science.nasa.gov/eclipses/safety/,Solar safety
+
+ChronoOrbit v2.4
+The following approximate distances in light years supplement existing OpenNGC coordinates.
+M6  1590  https://www.messier-objects.com/messier-6-butterfly-cluster/
+M36 4100  https://www.messier-objects.com/messier-36-pinwheel-cluster/
+M37 4511  https://www.messier-objects.com/messier-37/
+M38 4200  https://www.messier-objects.com/messier-38-starfish-cluster/
+M41 2300  https://www.messier-objects.com/messier-41/
+Original procedural illustrations of galaxies, star clusters, sunspots, stellar granulation, cloud motion and nebulae. HYG B-V colors are mapped to approximate display hues. Existing texture credits above apply.
+Morphology references (no new photographs included)
+https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-51/
+https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-87/
+https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-104/
+https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-13/
+https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-42/
+https://science.nasa.gov/sun/facts/
+https://science.nasa.gov/saturn/facts/
+
+v2.5 • Sky events
+NASA, solar contact effects https://science.nasa.gov/resource/putting-a-ring-on-it-2017-total-solar-eclipse/
+NASA, lunar shadow and color https://science.nasa.gov/moon/eclipses/
+NASA, transit stages https://eclipse.gsfc.nasa.gov/OH/transit12.html
+NASA APOD, dust and ion tails https://science.nasa.gov/image-article/apod-2024-june-4-comet-pons-brooks-develops-opposing-tails/
+Reference event times from the existing catalog. Local transit discs use Astronomy Engine apparent equatorial vectors with mean radii. Limb details, fireballs, meteor frequency, coma and tails are illustrative.
+
+v2.6 • Interactive lab
+NASA Space Place, seasonal geometry https://spaceplace.nasa.gov/seasons/en/
+NASA, eclipse geometry https://science.nasa.gov/eclipses/geometry/
+NASA, lunar eclipses https://science.nasa.gov/moon/eclipses/
+This idealized lab uses Earth's selected-year solar longitude with adjustable obliquity. The lunar model uses a sinusoidal latitude approximation and fixed mean angular radii, not an eclipse predictor.
+
+v2.8 — model comparisons (precomputed, no requests at runtime)
+JPL DE421 via Skyfield 1.55 · https://ssd.jpl.nasa.gov/planets/eph_export.html · https://rhodesmill.org/skyfield/
+Eclipse and transit predictions by Fred Espenak, NASA/GSFC · https://eclipse.gsfc.nasa.gov/
+1P/Halley, 1986 return, Marsden & Williams via https://academic.oup.com/view-large/19613475
+C/1995 O1, MPCW via Seiichi Yoshida · https://aerith.net/comet/catalog/1995O1/1995O1.html
+Other-epoch comparisons via Seiichi Yoshida · https://www.aerith.net/comet/catalog/1996B2/1996B2.html · https://www.aerith.net/comet/catalog/2020F3/2020F3.html
+
+IAU Meteor Data Center, List of All Meteor Showers (2022-02-28 snapshot). Additional catalogue references: Jopek & Kanuchova (2017), Planetary and Space Science 143, 3-6; Jopek & Kanuchova (2014), The Meteoroids 2013, 353-364; Jopek & Jenniskens (2011), NASA/CP-2011-216469, 7-13.

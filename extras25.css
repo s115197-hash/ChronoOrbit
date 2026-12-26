@@ -1,0 +1,7 @@
+.examples{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
+.examples button{align-content:center}
+#deck .stageRow{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:4px}
+#deck .stageToggle{color:#a3dffc;border:1px solid #83ceff32;border-radius:8px}
+#deck .stageToggle.on{background:#173f58;color:#b3ecff}
+#deck #read20{min-height:22px;font-variant-numeric:tabular-nums}
+@media(max-width:760px){#deck .stageRow{gap:1px 5px}#deck .stageRow button{padding:4px 5px}.event14 #deck .row{justify-content:center;column-gap:6px}#deck #read20{line-height:1.35}}

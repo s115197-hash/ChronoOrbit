@@ -1,0 +1,71 @@
+#lesson20{position:absolute;z-index:40;inset:0;background:radial-gradient(ellipse at 22% 37%,#12243d 0%,#07101e 50%,#050b14 94%);overflow:auto;overscroll-behavior:contain}
+#lesson20 canvas{position:static;display:block;width:100%;height:100%;min-height:0;min-width:0}
+.labWrap{margin:auto;width:min(1340px,95%);display:grid;gap:clamp(10px,1.6vh,22px);padding:0 14px 22px;grid-template-rows:auto auto minmax(310px,1fr) auto;min-height:100%}
+.labTop,.labHead,.labLine,.labBrand,.over20,.explain20,.explain20>div:last-child,.learnLinks{display:flex;align-items:center;gap:10px}
+.labTop,.labHead,.explain20{justify-content:space-between}
+.labTop{padding:12px 0;border-bottom:var(--l)}
+.labBrand{font-size:19px;letter-spacing:.1em}
+.labBrand .logo{display:block;width:52px;height:42px}
+.labTop button{white-space:nowrap}
+.labHead h2{font-size:clamp(27px,3vw,44px);line-height:1.2;margin:4px 0;color:#f6f9ff;letter-spacing:.03em}
+.labHead span,.over20 small{font-size:13px;color:#98b3d2}
+.labStamp{text-align:right;font-variant-numeric:tabular-nums}
+.labStamp b{display:block;font-weight:500;font-size:clamp(15px,1.5vw,21px);margin-bottom:4px;color:var(--c)}
+.labStage{display:grid;grid-template-columns:1.18fr 1fr;gap:14px}
+.labStage>div{min-width:0;border:var(--l);background:linear-gradient(153deg,#0b1829d6,#050d19c9);border-radius:18px;padding:12px 16px;display:grid;grid-template-rows:36px minmax(0,1fr)}
+.labStage .earthView20{grid-template-rows:36px minmax(0,1fr) 63px}
+.over20{font-size:15px;color:#d5eaff;white-space:nowrap}
+.over20 svg{color:var(--c)}
+.over20 small,.over20 button{margin-left:auto}
+.over20 button{color:var(--c);padding:5px;font-size:13px}
+#metrics20{display:flex;justify-content:space-around;align-items:center;border-top:1px solid #8bb6eb26;text-align:center;gap:8px;padding-top:8px}
+#metrics20 small{color:var(--m);display:block;margin-bottom:5px;font-size:12px}
+#metrics20 strong{font-size:clamp(14px,1.35vw,20px);color:#ebf7ff;font-weight:500;font-variant-numeric:tabular-nums}
+#metrics20 div:nth-child(2) strong,.stages20 em,.learnLinks button:first-child{color:var(--g)}
+.labLine{margin:0 0 12px}
+.labLine input{flex:1;min-width:32px;accent-color:var(--c)}
+.labLine .primary{border-radius:50%;padding:10px}
+.labLine button{white-space:nowrap}
+.stages20{display:grid;grid-template-columns:repeat(4,1fr);gap:7px}
+.stages20.luna20{grid-template-columns:repeat(8,1fr)}
+.stages20 button{padding:9px 4px;gap:8px;background:#101f32;border:1px solid #a5c9ff1f;color:#bad0e9;font-size:14px}
+.stages20 button:hover{background:#17304c}
+.stages20 button.current{background:#15354c;color:#b6eeff;border-color:#75cfffa6;box-shadow:inset 0 0 24px #6fcaff0a}
+#lesson20 .stages20 canvas{width:24px;height:24px;flex-shrink:0}
+.stages20 em{font:500 13px system-ui;letter-spacing:.08em}
+.explain20{padding:16px 2px 0;margin-top:14px;border-top:var(--l)}
+.explain20>div:last-child{flex-shrink:0}
+.explain20 strong{font-size:16px;font-weight:600;color:var(--g)}
+.explain20 p,#quiz20 p{margin:6px 0 0;color:#c2d3e8;font-size:14px;line-height:1.6}
+#quiz20{margin-top:14px;padding:14px;border-radius:12px;background:#132236}
+#quiz20 .flex{gap:10px;margin-top:9px;flex-wrap:wrap}
+#quiz20 .btn,.explain20 .btn{font-size:14px;white-space:normal}
+.learnLinks{margin:6px 0 11px;gap:6px}
+.learnLinks button{flex:1;gap:6px;padding:10px 6px;color:var(--c);font-size:14px}
+#deck #read20{color:#abcbe7;font-size:13px;text-align:center;padding-top:4px}
+#deck .stageRow{scrollbar-width:thin}
+.event14 #deck button{font-size:14px}
+@media(min-width:931px) and (min-height:606px){nav:has([data-a="lab20:0"]){top:calc(50% + (var(--h) - var(--b)) / 2)}nav:has([data-a="lab20:0"]) button{height:clamp(46px,7.5vh,73px)}}
+@media(max-width:1040px){.stages20.luna20{grid-template-columns:repeat(4,1fr)}}
+@media(max-width:930px),(max-height:605px){nav button{min-width:0;padding:3px 1px}#deck #read20{font-size:11px}.event14 #deck button{font-size:12px}.event14 #deck .row{flex-wrap:wrap;gap:1px}.event14 #deck .flex{gap:2px}.event14 #deck button{padding:5px 4px}}
+@media(max-width:760px){
+ .labWrap{width:100%;padding:0 12px 22px;grid-template-rows:auto auto auto auto;gap:10px}
+ .labBrand strong{display:none}.labBrand .logo{width:33px;height:32px}.labTop,.labTop .flex,.labLine{gap:4px}.labTop button,.labLine button{padding:7px;font-size:13px}.labTop .tabs{margin:0}
+ .labHead span{font-size:11px}.labHead h2{font-size:24px}.labStamp b{font-size:13px}
+ .labStage{grid-template-columns:1fr;gap:9px}
+ .labStage>div{height:clamp(210px,29dvh,295px);grid-template-rows:27px minmax(0,1fr);padding:6px 10px}
+ .labStage .earthView20{height:clamp(234px,31dvh,300px);grid-template-rows:26px minmax(0,1fr) 47px}
+ .over20{font-size:13px}.over20 small,.over20 button{font-size:11px}
+ #metrics20 small{font-size:11px;margin-bottom:2px}
+ .explain20{align-items:flex-start;flex-direction:column}.explain20 strong{font-size:15px}
+ .stages20{gap:4px}.stages20 button{font-size:12px;flex-direction:column;gap:3px;padding:6px 2px}
+ .labLine{margin-bottom:8px}.labLine [data-a=today20] svg{display:none}
+ .labTop .tabs button{padding:7px 5px}
+}
+nav .teach20{color:var(--g)}
+.caution20{color:#ffd197}
+@media(min-width:761px){.labStage{height:clamp(318px,47vh,610px)}.labWrap{grid-template-rows:auto auto auto auto;align-content:center}}
+.stages20 button span small{display:block;margin-top:3px;font-size:12px;font-variant-numeric:tabular-nums;color:#acd1df}
+.stages20 button span{white-space:normal}
+@media(max-width:760px){.stages20 button span small{font-size:10px}.stages20 button em{display:none}}
+@media(max-width:390px){.labBrand{display:none}.labStamp b{white-space:nowrap}.labHead h2{font-size:21px}.labTop button{font-size:12px}.labHead span{overflow-wrap:anywhere}}

@@ -1,0 +1,82 @@
+body{--c:#85d6fb;--m:#a5b7cf;--g:#e8c68a;--p:#0b1626ed;--l:1px solid #a4cbff29;font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased}
+#intro{isolation:isolate;overflow:hidden;background:#010309}
+#intro canvas{cursor:default}
+#intro button{position:static;transform:none;display:inline-flex;padding:9px 13px;font-weight:450;min-height:39px;letter-spacing:.035em}
+#intro button:focus:not(:focus-visible){outline:none}
+.bar22{position:absolute;top:clamp(15px,3.4vh,44px);right:clamp(14px,3vw,56px);display:flex;align-items:center;gap:12px}
+.bar22 button{color:#c8daed}
+.bar22 button+button{border:1px solid #9ec7ed40;border-radius:30px;background:#0a142450}
+.elapsed22{position:absolute;bottom:0;left:0;right:0;height:2px;transform-origin:left;background:linear-gradient(90deg,#5dbefd,#fcd195);opacity:.7}
+.ready22 .elapsed22{opacity:0}
+.welcome22{position:absolute;top:36.5%;left:50%;width:100%;text-align:center;display:flex;align-items:center;flex-direction:column;gap:0;opacity:0;pointer-events:none}
+.ready22 .welcome22{pointer-events:auto}
+.mark22 svg{width:min(33vw,33vh,322px);height:auto;filter:drop-shadow(0 0 22px #76cfff22)}
+.welcome22 h1{font:300 clamp(34px,min(9.8vh,10vw),100px)/1.07 'Avenir Next','Segoe UI',system-ui,sans-serif;margin:0;letter-spacing:-.056em;color:white}
+.welcome22 p{font-size:clamp(16px,min(4.6vh,4vw),40px);font-weight:300;color:#e5ecf7;letter-spacing:1.05em;padding-left:1.05em;margin:1.25vh 0 0}
+.choices22{display:flex;align-items:center;justify-content:center;margin-top:4.4vh;gap:14px;min-height:52px;position:relative}
+#intro .choices22 button{animation:appear22 .45s ease-out both;padding:12px 29px;font-size:clamp(15px,1.25vw,21px);border-radius:45px;border:1px solid #c5ddfba6;background:linear-gradient(155deg,#19334b96,#070f1b88);box-shadow:inset 0 0 12px #bddbff1c;letter-spacing:.12em}
+#intro .choices22 .explore22{flex-direction:row-reverse}
+#intro .choices22 .continue22{color:#101e2e;background:#b5e6ff;border-color:transparent}
+#intro .choices22 .again22{letter-spacing:.045em;font-size:13px;padding:2px 10px;background:#020b16a8;color:#b3c8de;border:0;box-shadow:none;position:absolute;top:calc(100% + 6px);min-height:30px}
+.again22 svg{width:14px}
+#intro .choices22 button:hover{background:#c1eaff;color:#07152a}
+.emblem22 svg{width:55px;height:40px}
+.brand{letter-spacing:-.035em}
+.brand small{letter-spacing:.42em}
+header,footer{background:linear-gradient(110deg,#0d1625f7,#070f1cef 80%)}
+nav,aside,#pip,#deck,#tools{box-shadow:0 8px 26px #0004,inset 0 1px 0 #c4ebff08;background-color:#0b1625ed}
+nav button{transition:color .19s,background .19s}
+nav button.on{box-shadow:inset 2px 0 var(--c);background:linear-gradient(90deg,#55c3fc29,#55c3fc08)}
+#pip{border:1px solid #8ec8f73b;border-radius:17px}
+#pt{background:linear-gradient(90deg,#0d2032,#0c1726)}
+#pt>span{display:flex;align-items:center;gap:8px}
+#pt>span:before{content:'';width:6px;height:6px;border-radius:50%;background:var(--c);box-shadow:0 0 8px #6ed5ff99}
+#hero h1{letter-spacing:.02em;font-weight:550}
+#hero h1 small{letter-spacing:.065em;font-weight:400}
+#hint:not(:empty){background:linear-gradient(125deg,#231f1ded,#121724f5);border-color:#fbd69d50;box-shadow:0 8px 30px #0003}
+#crumb .where21{padding:6px 10px;font-weight:500;color:#c2d6e8;background:#081222a1;border-radius:9px}
+#oldFrame{pointer-events:none}
+#scene{touch-action:none}
+#tools button,.btn{transition:color .2s,background-color .2s,border-color .2s}
+aside{scrollbar-gutter:stable;overscroll-behavior:contain}
+aside h3{font-weight:550;letter-spacing:.025em}
+aside .entry{border-radius:10px}
+aside .entry:hover{background:#77c5fc18}
+.audit22{margin:12px 0;border:var(--l);border-radius:12px;padding:12px;background:#101f31}
+.audit22 summary{cursor:pointer;line-height:1.55;font-size:14px;color:#a5dfff}
+.audit22 details{padding:10px 0;border-top:var(--l)}
+.audit22 .row{font-size:12px;white-space:normal;gap:4px;padding:4px 0;color:#c3d7ed}
+.audit22 section{padding:12px 0;border-bottom:var(--l);font-size:14px}
+.audit22 a{font-size:13px;color:var(--g)}
+@keyframes appear22{from{opacity:0;translate:0 6px}to{opacity:1;translate:0 0}}
+@media(min-width:931px) and (min-height:606px){
+ header,footer{padding-inline:clamp(14px,1.7vw,30px)}
+ nav{max-height:calc(100dvh - var(--h) - var(--b) - 26px);overflow-y:auto;scrollbar-width:none;top:calc((100dvh + var(--h) - var(--b)) / 2)}
+ #time{letter-spacing:.035em}
+ #hero .muted{font-size:13px}
+ footer .tabs.scale{padding:4px;background:#07111e;border:var(--l);border-radius:13px}
+}
+@media(max-width:930px),(max-height:605px){
+ .emblem22 svg{width:40px;height:32px}
+ #pt>span:before{display:none}
+ #crumb .where21{font-size:11px;padding:5px}
+ nav button.on{box-shadow:inset 0 -2px var(--c)}
+ #intro .choices22 button{padding:10px 16px;letter-spacing:.03em}
+ #intro .bar22 button{font-size:13px;padding:6px 10px;min-height:32px}
+ .bar22{gap:6px;top:12px}
+}
+@media(max-width:560px){
+ .welcome22{top:39%}
+ .mark22 svg{width:42vw}
+ .choices22{margin-top:4vh;gap:8px;flex-wrap:wrap;max-width:96vw}
+ #intro .choices22 button{font-size:14px}
+ .welcome22 h1{font-size:12vw}
+ .welcome22 p{font-size:5vw}
+}
+@media(max-height:500px){
+ .welcome22{top:39%}.mark22 svg{width:24vh}.welcome22 p{font-size:4vh}.welcome22 h1{font-size:8.4vh}.choices22{margin-top:2vh;min-height:32px}
+ #intro .choices22 button{min-height:28px;font-size:12px;padding:5px 11px}
+ .bar22{right:5px;top:5px}
+}
+@media(prefers-reduced-motion:reduce){#intro .choices22 button{animation:none}*{transition:none!important}}
+#intro .choices22 .explore22:before{content:"→";letter-spacing:0;font-size:1.15em}.choices22 .again22{left:50%;translate:-50% 0}#intro .choices22 .again22{animation:none}@media(max-width:410px){.labStamp b{font-size:11px}.labHead h2{overflow-wrap:anywhere}}
