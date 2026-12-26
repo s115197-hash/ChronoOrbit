@@ -1,0 +1,12 @@
+<body style="background:#fff;color:black;margin:0"><pre style="white-space:pre-wrap"></pre><iframe style="border:0" width=1024 height=768></iframe><script>
+let f=document.querySelector("iframe"),out=document.querySelector("pre"),log=m=>out.textContent+=m+"\n",tick=()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)))
+f.onload=async()=>{let d=f.contentDocument,rect=b=>b.getBoundingClientRect(),hit=(a,b)=>a.left<b.right-1&&a.right>b.left+1&&a.top<b.bottom-1&&a.bottom>b.top+1
+for(let [w,h] of [[320,568],[320,640],[360,740],[375,812],[390,844],[430,900],[568,320],[640,360],[667,375],[740,360],[844,390],[896,414],[915,412],[1024,600],[768,1024],[900,680],[932,670],[1024,768],[1194,834],[1210,800],[1280,720],[1366,768],[1440,900],[1920,1080],[2560,1440]]){
+f.width=w;f.height=h;let issues=[],btns=[...d.querySelectorAll('.scale button')]
+for(let b of btns){let a=rect(b);if(!a.width)continue;let t=d.createRange();t.selectNodeContents(b);let r=rect(t);if(r.left<a.left-1||r.right>a.right+1||r.right>w||r.left<0)issues.push(b.dataset.a+' '+Math.round(a.width)+'/'+Math.round(r.width))}
+let boxes=['#hero h1','.reduce27','#journey','#tools','#hint','#hero .flex','footer .scale','footer .flex','nav','#status19'].map(s=>[s,d.querySelector(s)]).filter(([s,b])=>b&&rect(b).width)
+for(let [s,b]of boxes){let a=rect(b);for(let [u,c]of boxes)if(s<u&&!b.contains(c)&&!c.contains(b)&&hit(a,rect(c)))issues.push(s+'+'+u)}
+log(w+' '+(issues.join(',')||'ok')+' '+d.querySelector('#hero h1')?.textContent+' '+btns.length)}
+log('END MATRIX')}
+f.src=(location.search==="?zh"?"visit30.html":"eng30.html")+"#id=Earth&s=0&f=0"
+</script>
